@@ -1,0 +1,6 @@
+{
+  "name": "CineDubs",
+  "description": "An IMDb-style movie platform showcasing available dub languages, theatrical and OTT releases, OTT platforms, and ratings from modern platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
